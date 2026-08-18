@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brad Minsley — Core Values</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #1a2744;
+      --gold:   #c9a84c;
+      --cream:  #faf8f4;
+      --text:   #2c2c2c;
+      --muted:  #6b6b6b;
+      --card:   #ffffff;
+      --shadow: 0 2px 20px rgba(26,39,68,0.08);
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--navy);
+      padding: 52px 24px 44px;
+      text-align: center;
+    }
+
+    header .eyebrow {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 6vw, 3rem);
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    header .subtitle {
+      font-size: 15px;
+      color: rgba(255,255,255,0.55);
+      font-weight: 400;
+      letter-spacing: 0.3px;
+    }
+
+    /* ── Gold rule ── */
+    .rule {
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* ── Values list ── */
+    .values {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .value-card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 32px 36px;
+      border-left: 4px solid var(--gold);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .value-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 28px rgba(26,39,68,0.13);
+    }
+
+    .value-number {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .value-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+
+    .value-desc {
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      margin-top: 52px;
+      font-size: 12px;
+      color: #bbb;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 480px) {
+      .value-card { padding: 24px 22px; }
+      .value-title { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="eyebrow">What I Believe</p>
+    <h1>Brad Minsley</h1>
+    <p class="subtitle">Core Values</p>
+  </header>
+  <div class="rule"></div>
+
+  <section class="values">
+
+    <div class="value-card">
+      <p class="value-number">01</p>
+      <h2 class="value-title">Be Kind.</h2>
+      <p class="value-desc">I truly believe that if you put kindness into the world, kindness comes back to you.</p>
+    </div>
+
+    <div class="value-card">
+      <p class="value-number">02</p>
+      <h2 class="value-title">Do the Right Thing.</h2>
+      <p class="value-desc">This is how you live a life with no regrets.</p>
+    </div>
+
+    <div class="value-card">
+      <p class="value-number">03</p>
+      <h2 class="value-title">Learn Deeply.</h2>
+      <p class="value-desc">Too often, people form strong opinions on limited and one-sided bits of information. It is a best practice to learn any topic or issue deeply from both sides to make the best decision.</p>
+    </div>
+
+    <div class="value-card">
+      <p class="value-number">04</p>
+      <h2 class="value-title">Have Grit.</h2>
+      <p class="value-desc">I don't think there is any element more important to success than having grit. You can outwork, outlast, and outthink any problem — but it takes grit.</p>
+    </div>
+
+    <div class="value-card">
+      <p class="value-number">05</p>
+      <h2 class="value-title">Be Grateful.</h2>
+      <p class="value-desc">I believe this is the secret to having a happy life. If you can take a moment to slow down and look around, we are the most fortunate generation to ever grace this planet, and we have so much to be grateful for.</p>
+    </div>
+
+  </section>
+
+  <footer>bradminsley.com</footer>
+
+</body>
+</html>
